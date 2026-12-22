@@ -1,187 +1,115 @@
-```markdown
-# 🏠 Home Energy Prediction System
+# 🏠 Smart Home Energy Consumption Prediction
 
 <p align="center">
-  <b>Machine Learning Based Home Energy Prediction</b>
+  <b>Machine Learning Based Smart Home Energy Prediction System</b>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python">
   <img src="https://img.shields.io/badge/Machine-Learning-orange">
-  <img src="https://img.shields.io/badge/Status-Academic%20Project-success">
-  <img src="https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter">
+  <img src="https://img.shields.io/badge/Scikit--Learn-ML-yellow?logo=scikitlearn">
+  <img src="https://img.shields.io/badge/Status-Under%20Development-yellow">
 </p>
 
 ---
 
 ## 📌 Project Overview
 
-The Home Energy Prediction System is a Machine Learning-based project designed to analyze household energy consumption patterns and predict energy usage based on relevant input parameters.
+Smart home energy management is important for monitoring electricity consumption and improving energy efficiency.
 
-The project aims to explore how Machine Learning techniques can help understand energy consumption, improve energy management, and support efficient electricity utilization.
+This project develops a Machine Learning-based prediction system that analyzes household energy consumption data and predicts electricity usage.
+
+The system aims to understand energy consumption patterns and support efficient electricity management in smart homes.
 
 ## 🎯 Project Objectives
 
-- Analyze household energy consumption data.
-- Identify important energy consumption patterns.
-- Perform data preprocessing and analysis.
-- Apply Machine Learning techniques.
-- Evaluate prediction performance.
-- Support efficient home energy management.
+- Analyze household energy consumption.
+- Understand electricity usage patterns.
+- Preprocess energy consumption data.
+- Develop Machine Learning prediction models.
+- Predict household energy consumption.
+- Evaluate model performance.
+- Support efficient energy management.
 
 ## 🛠️ Technologies Used
 
-| Technology | Purpose |
+| Technology | Application |
 |---|---|
-| Python | Programming Language |
+| Python | Programming |
 | NumPy | Numerical Computation |
 | Pandas | Data Processing |
 | Matplotlib | Data Visualization |
 | Seaborn | Statistical Visualization |
 | Scikit-learn | Machine Learning |
 | Jupyter Notebook | Development Environment |
+| Kaggle | Dataset and Development |
 
 ## 📊 Dataset Description
 
-The project uses a home energy dataset for analyzing household electricity consumption.
+The project uses household energy consumption data for analyzing and predicting electricity usage.
 
-The dataset is used to understand energy usage patterns and develop a prediction model.
+### Input Parameters
 
-Dataset source: Kaggle (if applicable).
+The actual input parameters depend on the dataset used in the project.
+
+Typical parameters may include:
+
+| Parameter | Description |
+|---|---|
+| Date and Time | Energy usage timestamp |
+| Voltage | Electrical voltage |
+| Current | Electrical current |
+| Power | Electricity consumption |
+| Temperature | Environmental temperature |
+
+### Output
+
+- Predicted household energy consumption.
+
+## 🤖 Machine Learning
+
+Machine Learning techniques are used to analyze historical energy consumption data and predict future electricity usage.
+
+The prediction model will be trained and evaluated using the available dataset.
 
 ## ⚙️ Project Workflow
 
 ```mermaid
 flowchart TD
-
     A([START]) --> B[Import Required Libraries]
-
-    B --> C[Load Home Energy Dataset]
-
-    C --> D[Explore Dataset]
-
-    D --> E[Data Preprocessing]
-
-    E --> F[Handle Missing Values]
-
-    F --> G[Feature Selection]
-
-    G --> H[Train-Test Splitting]
-
-    H --> I[Machine Learning Model Training]
-
-    I --> J[Model Evaluation]
-
-    J --> K[Performance Analysis]
-
-    K --> L[Home Energy Prediction]
-
-    L --> M[Display Prediction Results]
-
-    M --> N([END])
+    B --> C[Load Energy Consumption Dataset]
+    C --> D[Data Preprocessing]
+    D --> E[Exploratory Data Analysis]
+    E --> F[Feature Selection]
+    F --> G[Train-Test Splitting]
+    G --> H[Machine Learning Model Training]
+    H --> I[Model Evaluation]
+    I --> J[Energy Consumption Prediction]
+    J --> K[Display Predicted Results]
+    K --> L([END])
 
     style A fill:#d4edda,stroke:#28a745,color:#000
-    style N fill:#d4edda,stroke:#28a745,color:#000
-    style L fill:#cce5ff,stroke:#007bff,color:#000
-    style M fill:#d4edda,stroke:#28a745,color:#000
+    style L fill:#d4edda,stroke:#28a745,color:#000
+    style J fill:#cce5ff,stroke:#007bff,color:#000
 ```
 
-## 🤖 Machine Learning
+## 🚀 Expected Outcome
 
-Machine Learning is used to identify patterns in household energy consumption data and develop a model for predicting energy usage.
-
-The model performance can be evaluated using suitable regression metrics, depending on the implemented algorithm.
-
-## 📈 Data Visualization
-
-Data visualization helps understand household energy consumption patterns.
-
-Possible visualizations include:
-
-- Energy Consumption Distribution
-- Energy Usage Trends
-- Feature Correlation Heatmap
-- Actual vs Predicted Energy Consumption
-
-## 💻 Installation and Execution
-
-### Step 1: Clone the Repository
-
-```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-```
-
-### Step 2: Navigate to Project Folder
-
-```bash
-cd YOUR-REPOSITORY
-```
-
-### Step 3: Install Required Libraries
-
-```bash
-pip install numpy pandas matplotlib seaborn scikit-learn jupyter
-```
-
-### Step 4: Launch Jupyter Notebook
-
-```bash
-jupyter notebook
-```
-
-### Step 5: Run the Project
-
-Open `home-energy1.ipynb` and execute the notebook cells sequentially.
-
-## 📁 Project Structure
-
-```text
-Home-Energy-Prediction/
-│
-├── home-energy1.ipynb
-│
-├── README.md
-│
-└── dataset/
-    └── home_energy_dataset.csv
-```
-
-*The dataset folder is optional if the notebook downloads or accesses the dataset directly from Kaggle.*
-
-## 🚀 Future Enhancements
-
-- Real-time household energy monitoring.
-- Integration with IoT-based smart meters.
-- Development of a web-based prediction interface.
-- Energy consumption forecasting.
-- Smart energy-saving recommendations.
-- Integration with smart home automation systems.
+- Predict household energy consumption.
+- Understand electricity usage patterns.
+- Improve energy management.
+- Support smart home energy monitoring.
 
 ## 👨‍💻 Author
 
-**Siva Shakthi Varshan**
+**Yukesh**
 
-Electronics Engineering  
-VLSI Design and Technology
+BE - Electronics and Communication Engineering (ECE)
 
-## ⭐ Acknowledgement
+## 📌 Project Status
 
-This project was developed as an academic Machine Learning project to explore data-driven approaches for household energy consumption analysis and prediction.
+Under Development 🚀
 
 ---
 
-<p align="center">
-  <b>Smart Energy Prediction for a Smarter Home ⚡</b>
-</p>
-
-<p align="center">
-  ⭐ If you find this project interesting, consider giving
-  this repository a star!
-</p>
-```
-
-### ❤️ One important suggestion
-
-Before uploading, make sure the workflow matches your actual notebook. The diagram above is a proposed general workflow, not a verified representation of every executed step.
-
-I can also make a professional GitHub README with actual model names, dataset details, accuracy, and output screenshots once the complete notebook implementation is available.
+⭐ If you find this project useful, please give it a star!
